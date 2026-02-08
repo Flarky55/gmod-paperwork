@@ -1,0 +1,26 @@
+[h1]PaperWork[/h1]
+[url=https://github.com/Flarky55/gmod-paperwork][img]https://img.shields.io/badge/GitHub-333?logo=github[/img][/url]
+
+The damn bureaucracy is now in Garry's Mod!
+
+[h2]Features[/h2]
+[list]
+ [*] Displays papers in the world, in 3D space!
+ [*] Duplicator support
+[/list]
+
+[h2]Console Variable[/h2]
+[table]
+ [tr]
+  [th]Name[/th]
+  [th]Description[/th]
+ [/tr]
+ [tr]
+  [td]pw_render_resolution <string>[/td]
+  [td]Forces Derma to use specified skin[/td]
+ [/tr]
+ [tr]
+  [td]pw_render_distance <int>[/td]
+  [td]Distance of render[/td]
+ [/tr]
+[/table]

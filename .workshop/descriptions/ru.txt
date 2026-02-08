@@ -1,0 +1,30 @@
+[h1]PaperWork[/h1]
+[url=https://github.com/Flarky55/gmod-paperwork][img]https://img.shields.io/badge/GitHub-333?logo=github[/img][/url]
+
+Проклятая бюрократия теперь в гмоде!
+
+[quote=Василий Лебедев-Кумач. "Песенка бюрократа"]
+Без бумажки ты — букашка, а с бумажкой — человек.
+[/quote]
+
+[h2]Особенности[/h2]
+[list]
+ [*] Бумажки отображаются прямо в мире, в 3D пространстве!
+ [*] Поддержка дубликатора
+[/list]
+
+[h2]Консольные Переменные[/h2]
+[table]
+ [tr]
+  [th]Название[/th]
+  [th]Описание[/th]
+ [/tr]
+ [tr]
+  [td]pw_render_resolution <string>[/td]
+  [td]Разрешение отрисовки HTML-контента[/td]
+ [/tr]
+ [tr]
+  [td]pw_render_distance <int>[/td]
+  [td]Дальность прорисовки HTML-контента[/td]
+ [/tr]
+[/table]
